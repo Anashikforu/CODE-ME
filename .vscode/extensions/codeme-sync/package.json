@@ -1,0 +1,61 @@
+{
+  "name": "codeme-sync",
+  "displayName": "CODE-ME by Ash",
+  "description": "AI-powered coding assistant with editor selection sync - by Ash",
+  "version": "0.1.0",
+  "publisher": "Ash",
+  "author": {
+    "name": "Ash"
+  },
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ashiks/codeme"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": ["Other", "Machine Learning"],
+  "keywords": [
+    "ai",
+    "coding-assistant",
+    "llm",
+    "local-ai",
+    "code-completion"
+  ],
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "codeme.syncSelection",
+        "title": "CODE-ME: Sync Selection to REPL"
+      },
+      {
+        "command": "codeme.clearSelection",
+        "title": "CODE-ME: Clear Selection"
+      },
+      {
+        "command": "codeme.grantPermission",
+        "title": "CODE-ME: Grant Sync Permission"
+      },
+      {
+        "command": "codeme.revokePermission",
+        "title": "CODE-ME: Revoke Sync Permission"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "codeme.syncSelection",
+        "key": "ctrl+shift+c",
+        "mac": "cmd+shift+c",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "codeme.clearSelection",
+        "key": "ctrl+shift+x",
+        "mac": "cmd+shift+x"
+      }
+    ]
+  }
+}

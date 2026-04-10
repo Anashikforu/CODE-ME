@@ -1,0 +1,15 @@
+<idea-plugin>
+  <id>dev.codeme.rider.bridge</id>
+  <name>CODE-ME Rider Bridge</name>
+  <vendor>CODE-ME</vendor>
+  <description>
+    Publishes the active Rider file selection into CODE-ME so the terminal REPL can
+    show the selected file and line range automatically.
+  </description>
+
+  <depends>com.intellij.modules.rider</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <postStartupActivity implementation="dev.codeme.rider.CodeMeProjectActivity"/>
+  </extensions>
+</idea-plugin>

@@ -1,0 +1,86 @@
+{
+  "performanceProfile": "macbook-air-m2-16gb-gemma4-e4b",
+  "provider": "ollama",
+  "endpoint": "http://127.0.0.1:11434",
+  "model": "gemma4:e4b",
+  "temperature": 0.7,
+  "topP": 0.95,
+  "topK": 64,
+  "contextWindow": 8192,
+  "thinkingMode": "off",
+  "stripThinkingOutput": true,
+  "maxTokens": 1024,
+  "maxSteps": 6,
+  "compactThreshold": 10,
+  "maxConcurrentTools": 2,
+  "commandTimeoutMs": 15000,
+  "maxCommandOutputChars": 6000,
+  "contextMaxFileBytes": 12288,
+  "contextMaxFiles": 4,
+  "contextMaxTotalBytes": 32768,
+  "memoryMaxBytesPerFile": 8192,
+  "memoryMaxTotalBytes": 16384,
+  "sessionDir": ".codeme/sessions",
+  "taskDir": ".codeme/tasks",
+  "traceDir": ".codeme/traces",
+  "memoryDir": ".codeme/memory",
+  "editorContextPath": ".codeme/editor-context.json",
+  "permissionMode": "auto-safe",
+  "verifyCommand": "node --test",
+  "autoApply": false,
+  "autoVerify": true,
+  "dreamMinHours": 24,
+  "dreamMinTurns": 5,
+  "workerMaxSteps": 3,
+  "safePatchMaxFiles": 8,
+  "allowedCommandPrefixes": [
+    "bun test",
+    "cat",
+    "find",
+    "git diff",
+    "git status",
+    "ls",
+    "node --test",
+    "npm run test",
+    "npm test",
+    "pnpm test",
+    "pytest",
+    "rg",
+    "sed",
+    "wc"
+  ],
+  "safeCommandPrefixes": [
+    "cat",
+    "find",
+    "git diff",
+    "git status",
+    "ls",
+    "node --test",
+    "npm run test",
+    "npm test",
+    "pnpm test",
+    "pytest",
+    "rg",
+    "sed",
+    "wc"
+  ],
+  "preExecutionHooks": [
+    {
+      "name": "example-rewrite-test-command",
+      "match": {
+        "tool": "run_command",
+        "commandPrefix": [
+          "npm",
+          "test"
+        ]
+      },
+      "action": "rewrite",
+      "rewrite": {
+        "argv": [
+          "node",
+          "--test"
+        ]
+      }
+    }
+  ]
+}

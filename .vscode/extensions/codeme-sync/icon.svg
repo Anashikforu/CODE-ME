@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="text-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ffd89b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#19547b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="url(#bg-gradient)"/>
+
+  <!-- Code brackets -->
+  <path d="M 35 40 L 20 64 L 35 88" stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 93 40 L 108 64 L 93 88" stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Center symbol - lightning bolt for "ME" (My Editor) -->
+  <path d="M 70 35 L 50 64 L 60 64 L 50 93 L 72 60 L 62 60 Z" fill="#ffd700" stroke="#ffffff" stroke-width="2"/>
+
+  <!-- Small dots for decoration -->
+  <circle cx="64" cy="100" r="3" fill="#ffffff" opacity="0.7"/>
+  <circle cx="55" cy="100" r="2" fill="#ffffff" opacity="0.5"/>
+  <circle cx="73" cy="100" r="2" fill="#ffffff" opacity="0.5"/>
+</svg>

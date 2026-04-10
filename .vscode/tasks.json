@@ -1,0 +1,45 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "CODE-ME: Sync Selection",
+      "type": "shell",
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/scripts/write-editor-context.js",
+        "--out",
+        "${workspaceFolder}/.codeme/editor-context.json",
+        "--editor",
+        "vscode",
+        "--file",
+        "${file}",
+        "--cursor-line",
+        "${lineNumber}",
+        "--cursor-column",
+        "${columnNumber}",
+        "--selected-text",
+        "${selectedText}"
+      ],
+      "presentation": {
+        "reveal": "never",
+        "panel": "shared",
+        "showReuseMessage": false,
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "CODE-ME: Clear Selection",
+      "type": "shell",
+      "command": "rm",
+      "args": [
+        "-f",
+        "${workspaceFolder}/.codeme/editor-context.json"
+      ],
+      "presentation": {
+        "reveal": "never"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

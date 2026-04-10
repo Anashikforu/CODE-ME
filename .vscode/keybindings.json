@@ -1,0 +1,13 @@
+[
+  {
+    "key": "ctrl+shift+c",
+    "command": "workbench.action.tasks.runTask",
+    "args": "CODE-ME: Sync Selection",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+shift+x",
+    "command": "workbench.action.tasks.runTask",
+    "args": "CODE-ME: Clear Selection"
+  }
+]

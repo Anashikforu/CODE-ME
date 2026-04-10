@@ -1,0 +1,8 @@
+.codeme/
+node_modules/
+.DS_Store
+.npm-cache/
+*.tgz
+rider-plugin/.gradle/
+rider-plugin/build/
+rider-plugin/.intellijPlatform/
